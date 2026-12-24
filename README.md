@@ -4,6 +4,8 @@
 
 #Key findings included significant airway inflammation in both the Stressed and BRD groups. This was particularly apparent in the macrophage subset for both groups, where pseudobulk differential gene expression revealed a profound upregulation of inflammatory signaling in this subset for both groups. Other findings included a reduction of CD8+ T cells in the BRD affected calves, an increase in heat-shock signaling in the BRD affected calves, and surprisingly BRSV viral transcripts localized to neutrophils.
 
+#Versions for each R package used in analysis are found in the csv file "R_package_versions.csv".
+
 #Many, many custom functions are used for this analysis. They were originally created by Dylan Ammons for the most part (github user dyammons), and I did not edit them a lot. While they are also available on some of his repositories, for convenience of future users, I have also included them here. I do want to highlight however that they are not my original work. To start each analysis session, make sure to load in the functions at the beginning. There is also a csuFunc.R custom function specifically for the edgeR cellular abundance stats.
 
 #The code is organized as follows: 
